@@ -1,0 +1,229 @@
+.wrapper {
+  animation: fadeUp 0.4s ease 0.2s both;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.sectionLabel {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.count {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-primary);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 1px 7px;
+}
+
+/* Table card */
+.tableCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Empty state */
+.empty {
+  padding: 60px 24px;
+  text-align: center;
+  color: var(--text-muted);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-family: var(--font-sans);
+}
+
+.emptyHint {
+  font-size: 12px;
+  max-width: 280px;
+  line-height: 1.6;
+}
+
+/* Table scroll */
+.tableWrap {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+/* Header */
+.th {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  text-align: left;
+  padding: 10px 14px;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+  cursor: pointer;
+  white-space: nowrap;
+  user-select: none;
+  transition: color 0.15s ease, background 0.15s ease;
+}
+
+.th:hover {
+  color: var(--text-primary);
+  background: var(--bg-hover);
+}
+
+.thActive { color: var(--accent-red); }
+
+.thInner {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.sortIcon {
+  font-size: 10px;
+  color: var(--text-muted);
+  opacity: 0.5;
+  font-style: normal;
+}
+
+.sortActive {
+  color: var(--accent-red);
+  opacity: 1;
+}
+
+/* Rows */
+.row {
+  border-bottom: 1px solid var(--border-color);
+  transition: background 0.15s ease;
+  animation: fadeIn 0.3s ease both;
+}
+
+.row:last-child { border-bottom: none; }
+
+.row:hover { background: var(--bg-hover); }
+
+.td {
+  padding: 12px 14px;
+  vertical-align: middle;
+  color: var(--text-primary);
+}
+
+/* Company cell */
+.companyCell {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.companyAvatar {
+  width: 26px;
+  height: 26px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.companyName {
+  font-weight: 500;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+/* Role */
+.jobTitle {
+  color: var(--text-secondary);
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+/* Date */
+.dateText {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+/* Status badges */
+.statusBadge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 500;
+  padding: 3px 8px;
+  border-radius: 4px;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.statusApplied {
+  background: color-mix(in srgb, var(--accent-blue) 12%, transparent);
+  color: var(--accent-blue);
+}
+.statusInterviewing {
+  background: color-mix(in srgb, var(--accent-amber) 12%, transparent);
+  color: var(--accent-amber);
+}
+.statusRejected {
+  background: color-mix(in srgb, var(--accent-red) 12%, transparent);
+  color: var(--accent-red);
+}
+.statusGhosted {
+  background: color-mix(in srgb, var(--accent-purple) 12%, transparent);
+  color: var(--accent-purple);
+}
+.statusOffer {
+  background: color-mix(in srgb, var(--accent-green) 12%, transparent);
+  color: var(--accent-green);
+}
+
+/* JD link */
+.jdLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent-blue);
+  text-decoration: none;
+  padding: 3px 7px;
+  border-radius: 4px;
+  border: 1px solid color-mix(in srgb, var(--accent-blue) 30%, transparent);
+  transition: all 0.15s ease;
+}
+
+.jdLink:hover {
+  background: color-mix(in srgb, var(--accent-blue) 10%, transparent);
+}
+
+.noJd {
+  color: var(--text-muted);
+  font-size: 14px;
+}

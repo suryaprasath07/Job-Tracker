@@ -1,0 +1,38 @@
+.main {
+  min-height: calc(100vh - 60px);
+  padding: 32px 0 64px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.pageHeader {
+  margin-bottom: 28px;
+  animation: fadeUp 0.35s ease both;
+}
+
+.pageTitle {
+  font-family: var(--font-mono);
+  font-size: 26px;
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.pageSubtitle {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--text-muted);
+  font-family: var(--font-sans);
+  max-width: 480px;
+}
+
+.divider {
+  height: 1px;
+  background: var(--border-color);
+  margin: 28px 0;
+}
